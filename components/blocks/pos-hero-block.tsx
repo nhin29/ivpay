@@ -3,12 +3,12 @@ import { StackedCardsFan } from "@/components/elements/stacked-cards-fan";
 import { MotionTriggerWrapper } from "@/components/motion/motionTriggerWrapper";
 import { Button } from "@/components/ui/button";
 
-import { products } from "@/components/data-providers/products-provider";
+import { productsList } from "@/components/data-providers/products-provider";
 import { Icon } from "@/components/elements/icon";
 import Link from "next/link";
 
 export default function POSHeroBlock() {
-  const posProduct = products.find((product) => product.id === "pos");
+  const posProduct = productsList.find((product) => product.id === "pos");
 
   return (
     <section

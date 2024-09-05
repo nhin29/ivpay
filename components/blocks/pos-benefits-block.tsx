@@ -6,11 +6,11 @@ import { Heading } from "@/components/ui/heading";
 import { HorizontalScroll } from "@/components/motion/horizontal-scroll";
 import { MotionTriggerWrapper } from "@/components/motion/motionTriggerWrapper";
 
-import { products } from "@/components/data-providers/products-provider";
+import { productsList } from "@/components/data-providers/products-provider";
 
 export default function POSBenefitsBlock() {
   
-  const posProduct = products.find((product) => product.id === "pos");
+  const posProduct = productsList.find((product) => product.id === "pos");
 
   return (
     <section
